@@ -4,7 +4,7 @@ Architecture built in assignment has been improved and have been made more robus
 
 # Architecture Diagram:
 
-![](https://github.com/airavata-courses/madrinathapa/blob/master/Assignment1/Architecture/Architecture_diagram.png)
+![](https://github.com/airavata-courses/madrinathapa/blob/master/Assignment1/Architecture/Architecture_diagram_v2.png)
 
 # RabbitMQ:
 I have used direct exchange and each message is published with a routing key and is routed to the queue whose binding key is same as the routing key.
