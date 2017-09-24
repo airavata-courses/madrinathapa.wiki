@@ -1,6 +1,6 @@
 ### Architecture
 
-![](https://github.com/airavata-courses/madrinathapa/blob/master/Assignment1/Architecture/Architecture.png)
+![](https://github.com/airavata-courses/madrinathapa/blob/master/Assignment1/Architecture/Architecture_diagram_v2.png)
 
 ### Microservice 1 - Hello world (Node and Express)
 This is the first service which takes the username as an input and sends back a greeting "Hello username".
