@@ -25,8 +25,8 @@ All microservices are running on an instance with public IP - 129.114.104.54
 API Gateway is running on the same VM where RabbitMQ and Jenkins are running.
 URL: http://129.114.104.76:58912
 
-#User Interface
-API Gateway is running on the same VM where RabbitMQ and Jenkins are running.
+# User Interface
+User interface is running on the same VM where RabbitMQ and Jenkins are running.
 URL: http://129.114.104.76:3000.
 
 The interface has three text input fields and a button for each input.
